@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #F4F0E9;
+    color: #3A2E27;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    border-color: #D8CFC2;
+  }
+}
+
+/* 2026 Warm Neutral Theme Variables */
+:root {
+  --canvas-base: #F4F0E9;
+  --canvas-surface: #E4DCD1;
+  --canvas-card: #EDE5DB;
+  --ink-primary: #3A2E27;
+  --ink-muted: #7A6F65;
+  --accent-primary: #FF6F3C;
+  --accent-secondary: #3DDC84;
+  --accent-tertiary: #7B4F6E;
+  --line-hairline: #D8CFC2;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F0E9;
+}
+::-webkit-scrollbar-thumb {
+  background: #D8CFC2;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7A6F65;
+}
+
+/* Parallax Utility Classes */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+}
